@@ -556,3 +556,83 @@ items:
         sale_ends: null
         notes: Newer model with stand + Peltier cooling. Free shipping, import fees incl., delivery Dec 14-23. Also needs 80W+ SUPERVOOC brick and magnetic case.
     pick: null
+  - id: ski-edge-sharpening-kit
+    name: Ski edge sharpening kit (home tuning)
+    qty: 1
+    category: ski
+    status: researching
+    budget: null
+    must_have: [side-edge guide, diamond stones, gummi stone]
+    research: research/ski/edge-sharpening-kit.md
+    options:
+      - product: SVST Pro-Edge Beveler, stainless plate, 92° (= 2° side / Euro 88°)
+        store: Utah Ski Gear
+        price: 31.46
+        regular_price: 34.95
+        unit: count
+        unit_qty: 1
+        url: https://www.utahskigear.com/products/svst-pro-edge-beveler-stainless
+        checked: 2026-11-28
+        sale_ends: null
+        notes: Pick angle to match skis' side bevel (most all-mountain = 2°/92°; some 3°/93° $30.56). In stock all angles. Free shipping over $50.
+      - product: DMT 70mm diamond stone set (extra coarse 220 / coarse 325 / fine 600)
+        store: Utah Ski Gear
+        price: 39.29
+        regular_price: 43.65
+        unit: count
+        unit_qty: 3
+        url: https://www.utahskigear.com/products/dmt-70mm-3-piece-diamond-stone-set-extra-coarse-coarse-fine
+        checked: 2026-11-28
+        sale_ends: null
+        notes: $13.10 per stone. Same order as SVST guide.
+      - product: Swix Gummy Stone, soft grey (T0992)
+        store: Utah Ski Gear
+        price: 13.50
+        regular_price: null
+        unit: count
+        unit_qty: 1
+        url: https://www.utahskigear.com/products/swix-gummy-stone-grey-soft
+        checked: 2026-11-28
+        sale_ends: null
+        notes: Deburr/polish after diamonds. Pick bundle total $84.25, free ship.
+      - product: RaceWax Diamond Wax Tuning Kit (RC-8311-BFCM)
+        store: RaceWax
+        price: 114.99
+        regular_price: 144.99
+        unit: count
+        unit_qty: 1
+        url: https://racewax.com/products/racewax-diamond-wax-tuning-kit-rc-8311-bfcm
+        checked: 2026-11-28
+        sale_ends: null
+        notes: BFCM bonus = free brass + horsehair brushes (~$30); no other codes stack. Includes iron, Swix 88/89 side guide, file, 600 diamond, gummi, 3 WEND waxes, nylon brush, scrapers, P-tex, bag. Free ship over $100. End date not posted.
+      - product: RaceWax Diamond Kit + Elite metal ski vise
+        store: RaceWax
+        price: 164.99
+        regular_price: 194.99
+        unit: count
+        unit_qty: 1
+        url: https://racewax.com/products/racewax-diamond-ski-wax-tuning-kit-plus-elite-ski-vise-metal-bfcm
+        checked: 2026-11-28
+        sale_ends: null
+        notes: Same kit + vise for $50 more. In stock.
+      - product: RaceWax Diamond Ski Snowboard Wax Tuning Kit
+        store: Amazon (sold by RaceWax)
+        price: 114.99
+        regular_price: null
+        unit: count
+        unit_qty: 1
+        url: https://www.amazon.com/dp/B08K4LB3WC
+        checked: 2026-11-28
+        sale_ends: null
+        notes: Same price, no free brushes. Prime Visa 5% ($5.75) < $30 brushes, so buy direct.
+      - product: Swix diamond stones 100mm, 200/400/600 set (ZL-6059)
+        store: Amazon (sold by RaceWax, ships from Amazon)
+        price: 73.56
+        regular_price: null
+        unit: count
+        unit_qty: 3
+        url: https://www.amazon.com/dp/B01KUCAJ4Y
+        checked: 2026-11-28
+        sale_ends: null
+        notes: $24.52/stone, ~2x DMT 70mm set. In stock. Only if you want longer 100mm stones.
+    pick: null
