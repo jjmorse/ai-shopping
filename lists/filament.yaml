@@ -156,6 +156,36 @@ items:
     must_have: [1.75 mm, compatible with Bambu X2D]
     research: research/3d-printing/filament.md
     options:
+      - product: Elegoo Rapid PLA+ 4 x 1 kg, Black (high speed)
+        store: Amazon
+        price: 36.51
+        regular_price: 42.96
+        unit: kg
+        unit_qty: 4
+        url: https://www.amazon.com/dp/B0C6XH6J1R
+        checked: 2026-11-28
+        sale_ends: null
+        notes: "Rated 30-600 mm/s. Cyber Monday deal, 365-day low. 4.6 stars, 7,882 ratings. Black & Gray 4-pack $37.36; Black/White/Beige/Grey $37.99."
+      - product: Sunlu High Speed PLA 4 x 1 kg, Black
+        store: Amazon
+        price: 37.71
+        regular_price: 51.99
+        unit: kg
+        unit_qty: 4
+        url: https://www.amazon.com/dp/B0D4LQW7K8
+        checked: 2026-11-28
+        sale_ends: null
+        notes: "Rated 30-600 mm/s. Cyber Monday deal, 365-day low. 4.5 stars, 756 ratings."
+      - product: Sunlu PLA+ 2.0 4 x 1 kg, Black
+        store: Amazon
+        price: 40.79
+        regular_price: 50.99
+        unit: kg
+        unit_qty: 4
+        url: https://www.amazon.com/dp/B0DGXFXP45
+        checked: 2026-11-28
+        sale_ends: null
+        notes: "Tougher PLA+, rated up to ~300 mm/s per Sunlu chart. Cyber Monday deal. 4.5 stars, 1,871 ratings."
       - product: Geeetech PLA 5 kg, Black
         store: AliExpress
         price: 30.49
