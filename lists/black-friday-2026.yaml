@@ -394,6 +394,22 @@ items:
     must_have: [cordless]
     research: null
     options:
+      - product: BLACK+DECKER dustbuster AdvancedClean 16V (CHV1410L)
+        store: Amazon
+        price: 41.99
+        regular_price: 59.99
+        url: https://www.amazon.com/dp/B006LXOJC0
+        checked: 2026-11-28
+        sale_ends: null
+        notes: Tested pick - CNN best cordless handheld, Reviewed best value, ATK also great (10m40s runtime, 4 h charge). TechGearLab scored it low (weak on flour/pet hair). 4.4 stars / 112K. Charging base, no USB-C.
+      - product: BLACK+DECKER dustbuster Pivot Vac 20V (BDH2000PL)
+        store: Amazon
+        price: 62.95
+        regular_price: 89.99
+        url: https://www.amazon.com/dp/B00IOEFBKS
+        checked: 2026-11-28
+        sale_ends: null
+        notes: ATK best overall ("outstanding", 10m46s, 3.5 h charge). 4.4 stars / 30.7K. No USB-C.
       - product: BLACK+DECKER dustbuster 12V HHVI320JR02
         store: Amazon
         price: 37.99
@@ -401,7 +417,7 @@ items:
         url: https://www.amazon.com/dp/B01DAI5CF6
         checked: 2026-11-27
         sale_ends: null
-        notes: In stock, 18.5K reviews. Not yet compared with a bare-tool vac for a battery platform Josh may own.
+        notes: In Josh's cart. 4.3 stars / 18.5K. No independent hands-on tests found. No USB-C.
     pick: null
 
   - id: hose
