@@ -206,25 +206,33 @@ items:
     category: black-friday
     status: researching
     budget: null
-    must_have: [USB-C]
+    must_have: [USB-C, fits OnePlus 15, analog triggers, back buttons]
     research: research/black-friday/phone-controller.md
     options:
-      - product: Backbone Pro
-        store: Amazon
-        price: 119.99
-        regular_price: 169.99
-        url: https://link.amazon/B0eOfvgrN
-        checked: 2026-11-26
-        sale_ends: null
-        notes: All-time low; USB-C + Bluetooth; iPhone 15+/Android.
       - product: Razer Kishi V3
         store: Amazon
         price: 59.99
         regular_price: 99.99
         url: https://www.amazon.com/dp/B0F233Y5YL
-        checked: 2026-11-26
-        sale_ends: null
-        notes: $1 above all-time low.
+        checked: 2026-11-28
+        sale_ends: 2026-11-30
+        notes: "In stock, sold by Amazon. TMR sticks, Hall triggers, 2 microswitch back buttons, passthrough (slow). Low was $53 Prime-only (Oct 2026)."
+      - product: Razer Kishi V3 Pro
+        store: Amazon
+        price: 107.99
+        regular_price: 149.99
+        url: https://www.amazon.com/dp/B0F231T7BG
+        checked: 2026-11-28
+        sale_ends: 2026-11-30
+        notes: "In stock, sold by Amazon. Adds haptics, L4/R4, 8-way D-pad, iPad mini fit. Low ~$104 (Oct 2026)."
+      - product: Backbone Pro
+        store: Amazon
+        price: 119.99
+        regular_price: 169.99
+        url: https://www.amazon.com/dp/B0DQM23MLZ
+        checked: 2026-11-28
+        sale_ends: 2026-11-30
+        notes: "In stock, sold by Backbone Labs. Bluetooth + battery for PC/TV; no Hall/TMR sticks per owners."
       - product: Backbone One (2nd gen)
         store: Amazon
         price: 59.99
@@ -232,8 +240,8 @@ items:
         url: https://link.amazon/B0ekG5Sgi
         checked: 2026-11-26
         sale_ends: null
-        notes: "From $60."
-    pick: null
+        notes: "Not rechecked; weaker for emulation than Kishi V3 at same price."
+    pick: null  # recommended Razer Kishi V3; Josh to confirm
 
   - id: domain-transfer
     name: Domain transfer
