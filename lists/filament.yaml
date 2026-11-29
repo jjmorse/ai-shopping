@@ -156,6 +156,16 @@ items:
     must_have: [1.75 mm, compatible with Bambu X2D]
     research: research/3d-printing/filament.md
     options:
+      - product: Kingroon PLA 10 kg (10 x 1 kg), Black, US store
+        store: AliExpress (KINGROON US Official Store)
+        price: 59.34
+        regular_price: 193.40
+        unit: kg
+        unit_qty: 10
+        url: https://www.aliexpress.us/item/3256809479193765.html
+        checked: 2026-11-29
+        sale_ends: null
+        notes: "Free shipping from US, ~2 days. $7 off $39 coupon brings it to ~$52.34 ($5.23/kg), cheapest found. 4.9 stars, 1,194 reviews. Cardboard spools per a review: use AMS-safe edge rings or respool. Not high-speed rated. Signed-out price."
       - product: Elegoo Rapid PLA+ 4 x 1 kg, Black (high speed)
         store: Amazon
         price: 36.51
