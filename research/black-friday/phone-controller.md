@@ -24,7 +24,7 @@ Emulation wants Hall/TMR sticks, analog triggers, back buttons for mapping. No c
 
 ## Recommendation
 
-**Buy:** GameSir G8+ Bluetooth, $71.99.
+**Buy:** GameSir G8+ Bluetooth, $63.99 at Best Buy (black; Amazon Fortnite Edition $71.99).
 **Runner-up:** Razer Kishi V3, $59.99.
 **Why:** G8+ is the only option with wireless Z13 support that a reviewer confirmed shows up as a standard PS4 pad on PC, which Linux and Steam handle natively. It has Hall sticks/triggers, back buttons and gyro. Kishi V3 wins on phone feel (TMR, wired, passthrough charging) but needs a cable on the Z13.
 

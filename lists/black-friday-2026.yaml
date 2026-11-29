@@ -209,6 +209,14 @@ items:
     must_have: [one controller for OnePlus 15 + ROG Flow Z13 (Linux), analog triggers, back buttons]
     research: research/black-friday/phone-controller.md
     options:
+      - product: GameSir G8+ Bluetooth (black)
+        store: Best Buy
+        price: 63.99
+        regular_price: null
+        url: https://www.bestbuy.com/product/gamesir-g8-plus-bluetooth-mobile-game-controller-nintendo-switch-switch-2-ios-android-tablets-hall-effect-joysticks-triggers-black/J3Q5QYHZ9L/sku/6625298
+        checked: 2026-11-29
+        sale_ends: null
+        notes: "Best price. Free ship next day; pickup I-70 & Tower Rd (2 left 11/29). $79.99 is 'comp. value', not a real was-price."
       - product: GameSir G8+ Bluetooth (Fortnite Edition blue)
         store: Amazon
         price: 71.99
