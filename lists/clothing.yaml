@@ -65,6 +65,16 @@ items:
         checked: 2026-11-30
         sale_ends: null
         notes: "Small sized for 6'0-6'2\", waist 28-31. Inseam not published. Free shipping only over $150."
+      - product: Idtswch Tall Open Bottom Sweatpants, Small / Tall (34" inseam) (Black, Navy, Black Gray, Light Gray)
+        store: Amazon
+        price: 29.59
+        regular_price: 36.99
+        unit: count
+        unit_qty: 1
+        url: https://www.amazon.com/dp/B0922LTYZ8?th=1&psc=1
+        checked: 2026-11-30
+        sale_ends: 2026-12-01
+        notes: "Black $29.59 (Cyber Monday, deal timer ~17h at 7:50 AM MT); other colors $30.39. Labeled inseam 34\". Lightweight 260 GSM cotton/poly stretch french terry, not fleece ('yoga pant', dressy-casual). 4.5 stars over 2,097 reviews; tall/slim owners praise length; some call fabric thin; Amazon flags 'frequently returned due to loose fit'. Ships/sold by Amazon/Idtswch-US, delivery Thu Dec 3 to default address (Traverse City), free returns until Jan 31 2027. Jogger version (B08SM1NG6V, $31.19, S/34 black/navy/grey in stock) runs slim per seller."
     pick: null
 
   - id: zip-hoodie-long-sleeve

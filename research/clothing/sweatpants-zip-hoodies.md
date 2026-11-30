@@ -12,6 +12,7 @@ Core problem: mainstream "Tall" lines start at M, so a slim waist + long inseam 
 
 - **Nike** (added after Josh flagged it): S Tall in Club Joggers and Club Full-Zip Hoodie, plus Tech Fleece. Extra 40% off shown on product pages, ends 11/30. Nike publishes no tall inseam/sleeve numbers, so fit length is unverified.
 - **adidas:** has ST sizes, but S Tall is sold out on nearly every pant in its tall section (availability API); only Z.N.E. pant in stock.
+- **Amazon:** Idtswch sells sweatpants by waist size + labeled inseam (S with 34"), ~$30, arrives Dec 3, free returns to Jan 31. Lightweight french terry, not fleece. No S Tall hoodies found on Amazon: Nike listings there skip S Tall (Club Joggers start at L Tall), Amazon Essentials tall starts at XXL.
 - **Under Armour:** product pages 404'd; not verified.
 - **Dead ends (checked):** Gap VintageSoft joggers/hoodies: Tall sizes exist only M-XXXL (page data has no "S Tall" SKU). J.Crew '83 fleece Tall: M-XXL only. Old Navy "tall sweatpants" page is an SEO page with no men's tall products. American Giant Classic Full Zip S is chest 40-42 (too roomy for a slim S).
 - **American Tall** is the one brand found with an **S in a "Semi Tall" length**: S Semi Tall = waist 29-31, inseam 34-35 (pants) and 35" sleeve (tops). Their "Tall" adds ~2" more. Cyber Monday prices already applied on site (up to 50% off). No extra code found on Slickdeals.
