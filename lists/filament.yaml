@@ -9,7 +9,7 @@ items:
     name: Silk PLA, silver
     qty: null
     category: 3d-printing
-    status: researching
+    status: bought
     budget: null
     must_have: [1.75 mm, compatible with Bambu X2D]
     research: research/3d-printing/filament.md
@@ -74,13 +74,13 @@ items:
         checked: 2026-11-26
         sale_ends: 2026-12-01
         notes: "About $12/kg. Check whether bundle is single color or mixable."
-    pick: null
+    pick: "Sunlu Silk PLA 4 x 1 kg bundle (Light Gold, Silver, Black, Red)"
 
   - id: silk-pla-gold
     name: Silk PLA, gold
     qty: null
     category: 3d-printing
-    status: researching
+    status: bought
     budget: null
     must_have: [1.75 mm, compatible with Bambu X2D]
     research: research/3d-printing/filament.md
@@ -145,13 +145,13 @@ items:
         checked: 2026-11-26
         sale_ends: 2026-12-02
         notes: "Metallic (not silk) look. Buy 2 save 20%, 4 save 25%, 10 save 30% on eligible items."
-    pick: null
+    pick: "Sunlu Silk PLA 4 x 1 kg bundle (Light Gold, Silver, Black, Red)"
 
   - id: pla-black
     name: PLA, black
     qty: null
     category: 3d-printing
-    status: researching
+    status: bought
     budget: null
     must_have: [1.75 mm, compatible with Bambu X2D]
     research: research/3d-printing/filament.md
@@ -286,5 +286,35 @@ items:
         checked: 2026-11-26
         sale_ends: 2026-12-02
         notes: "Matte finish. Bulk tiers up to 30% off."
-    pick: null
+    pick: "Sunlu 4 kg black (bought 2026-11-29; exact line not recorded)"
 
+  - id: pla-green-brown
+    name: PLA, green and brown
+    qty: null
+    category: 3d-printing
+    status: researching
+    budget: null
+    must_have: [1.75 mm, compatible with Bambu X2D]
+    research: research/3d-printing/filament.md
+    options:
+      - product: Sunlu PLA+ 2.0 4 x 1 kg (Coffee Brown, Beige, Olive Green, Oak)
+        store: Amazon
+        price: 40.79
+        regular_price: 50.99
+        unit: kg
+        unit_qty: 4
+        url: https://www.amazon.com/dp/B0GGRF8CVJ
+        checked: 2026-11-30
+        sale_ends: 2026-11-30
+        notes: "Same listing also has Black/Grey/Coffee Brown/Olive Green. Rated up to 300 mm/s. 4.5 stars, 1,878 ratings. 90-day low."
+      - product: Elegoo Rapid PLA+ 1 kg, Brown
+        store: Amazon
+        price: 15.29
+        regular_price: null
+        unit: kg
+        unit_qty: 1
+        url: https://www.amazon.com/dp/B0C6XH6J1R
+        checked: 2026-11-30
+        sale_ends: null
+        notes: "High speed. Same listing: Green $15.29, Chocolate Brown $16.14, Teal Green $16.14."
+    pick: null
