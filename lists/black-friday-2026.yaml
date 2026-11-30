@@ -204,11 +204,27 @@ items:
     name: Phone controller
     qty: 1
     category: black-friday
-    status: researching
+    status: bought
     budget: null
-    must_have: [USB-C, fits OnePlus 15, analog triggers, back buttons]
+    must_have: [one controller for OnePlus 15 + ROG Flow Z13 (Linux), analog triggers, back buttons]
     research: research/black-friday/phone-controller.md
     options:
+      - product: GameSir G8+ Bluetooth (black)
+        store: Best Buy
+        price: 63.99
+        regular_price: null
+        url: https://www.bestbuy.com/product/gamesir-g8-plus-bluetooth-mobile-game-controller-nintendo-switch-switch-2-ios-android-tablets-hall-effect-joysticks-triggers-black/J3Q5QYHZ9L/sku/6625298
+        checked: 2026-11-29
+        sale_ends: null
+        notes: "Best price. Free ship next day; pickup I-70 & Tower Rd (2 left 11/29). $79.99 is 'comp. value', not a real was-price."
+      - product: GameSir G8+ Bluetooth (Fortnite Edition blue)
+        store: Amazon
+        price: 71.99
+        regular_price: 89.99
+        url: https://www.amazon.com/dp/B0HKNJZQ46
+        checked: 2026-11-29
+        sale_ends: 2026-11-30
+        notes: "In stock, sold by GameSir Official Store US. Hall sticks/triggers, 2 back buttons, gyro, rumble. BT to phone (110-215 mm). PC via BT or USB-C shows as DS4 (TechRadar). Dongle $24.99 extra (B0HM7CTF6P). 314 g; no phone charging."
       - product: Razer Kishi V3
         store: Amazon
         price: 59.99
@@ -216,7 +232,7 @@ items:
         url: https://www.amazon.com/dp/B0F233Y5YL
         checked: 2026-11-28
         sale_ends: 2026-11-30
-        notes: "In stock, sold by Amazon. TMR sticks, Hall triggers, 2 microswitch back buttons, passthrough (slow). Low was $53 Prime-only (Oct 2026)."
+        notes: "In stock, sold by Amazon. TMR sticks, Hall triggers, 2 microswitch back buttons, passthrough (slow). Wired only; Z13 via USB-C cable. Linux untested."
       - product: Razer Kishi V3 Pro
         store: Amazon
         price: 107.99
@@ -224,7 +240,7 @@ items:
         url: https://www.amazon.com/dp/B0F231T7BG
         checked: 2026-11-28
         sale_ends: 2026-11-30
-        notes: "In stock, sold by Amazon. Adds haptics, L4/R4, 8-way D-pad, iPad mini fit. Low ~$104 (Oct 2026)."
+        notes: "In stock, sold by Amazon. Adds haptics, L4/R4, 8-way D-pad. Wired only."
       - product: Backbone Pro
         store: Amazon
         price: 119.99
@@ -232,16 +248,24 @@ items:
         url: https://www.amazon.com/dp/B0DQM23MLZ
         checked: 2026-11-28
         sale_ends: 2026-11-30
-        notes: "In stock, sold by Backbone Labs. Bluetooth + battery for PC/TV; no Hall/TMR sticks per owners."
-      - product: Backbone One (2nd gen)
+        notes: "In stock, sold by Backbone Labs. ALPS sticks + Hall triggers (Backbone FAQ), drift under 1-yr warranty. BLE to PC/TV; Linux unverified."
+      - product: 8BitDo Ultimate Mobile Gaming Controller
         store: Amazon
-        price: 59.99
+        price: 49.99
         regular_price: null
-        url: https://link.amazon/B0ekG5Sgi
-        checked: 2026-11-26
+        url: https://www.amazon.com/dp/B0DK36N98Q
+        checked: 2026-11-29
         sale_ends: null
-        notes: "Not rechecked; weaker for emulation than Kishi V3 at same price."
-    pick: null  # recommended Razer Kishi V3; Josh to confirm
+        notes: "Only 1 left. Bluetooth, Hall sticks/triggers, 2 back paddles, fits 100-170 mm. Listed Android-only; PC use per one owner only."
+      - product: GameSir G8 Galileo (wired)
+        store: Amazon
+        price: 63.99
+        regular_price: 79.99
+        url: https://www.amazon.com/dp/B0CM3C9HRG
+        checked: 2026-11-29
+        sale_ends: null
+        notes: "Wired USB-C mobile-only; not the G8+ Bluetooth. Listed to avoid confusion."
+    pick: GameSir G8+ Bluetooth  # Josh bought 2026-11-29
 
   - id: domain-transfer
     name: Domain transfer
