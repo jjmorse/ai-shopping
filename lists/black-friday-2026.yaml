@@ -204,7 +204,7 @@ items:
     name: Phone controller
     qty: 1
     category: black-friday
-    status: researching
+    status: bought
     budget: null
     must_have: [one controller for OnePlus 15 + ROG Flow Z13 (Linux), analog triggers, back buttons]
     research: research/black-friday/phone-controller.md
@@ -265,7 +265,7 @@ items:
         checked: 2026-11-29
         sale_ends: null
         notes: "Wired USB-C mobile-only; not the G8+ Bluetooth. Listed to avoid confusion."
-    pick: null  # recommended GameSir G8+ Bluetooth; runner-up Kishi V3; Josh to confirm
+    pick: GameSir G8+ Bluetooth  # Josh bought 2026-11-29
 
   - id: domain-transfer
     name: Domain transfer
