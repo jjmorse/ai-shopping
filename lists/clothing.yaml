@@ -1,0 +1,101 @@
+list: clothing
+title: Clothing
+source: null
+updated: 2026-11-30
+
+items:
+  - id: sweatpants-long-inseam
+    name: Sweatpants, 30 waist / 34 inseam
+    qty: 1
+    category: clothing
+    status: researching
+    budget: null
+    must_have:
+      - waist ~30 (alpha S) with 34" inseam; most brands' tall lines start at M
+      - black, grey, or dark blue/green
+    research: research/clothing/sweatpants-zip-hoodies.md
+    options:
+      - product: American Tall Everyday Fleece Jogger, S / Semi Tall (Black, Charcoal Mix, Grey Mix, Boreal Forest)
+        store: American Tall
+        price: 48.00
+        regular_price: 65.00
+        unit: count
+        unit_qty: 1
+        url: https://americantall.com/products/everyday-fleece-jogger-in-black
+        checked: 2026-11-30
+        sale_ends: 2026-11-30
+        notes: "Size chart: S Semi Tall = waist 29-31, fits inseam 34-35. S/Semi Tall in stock in all 4 colors (Shopify variant data). Free shipping $60+, 3-10 day delivery, free size exchanges, $9 return label for refund. Rakuten 2%."
+      - product: American Tall Everyday Fleece Straight-Leg Sweatpants, S / Semi Tall (Black, Royal Navy, Charcoal Mix)
+        store: American Tall
+        price: 48.00
+        regular_price: 65.00
+        unit: count
+        unit_qty: 1
+        url: https://americantall.com/products/everyday-fleece-straight-leg-sweatpants-in-black
+        checked: 2026-11-30
+        sale_ends: 2026-11-30
+        notes: "Open hem version of the jogger. Same S Semi Tall chart. S/Semi Tall in stock in black, navy, charcoal; grey mix sold out."
+      - product: lululemon Steady State SuperLoft Jogger *Tall, S (Black, True Navy, Heathered Vintage Grey)
+        store: lululemon
+        price: 98.00
+        regular_price: 98.00
+        unit: count
+        unit_qty: 1
+        url: https://shop.lululemon.com/p/mens-steady-state-superloft-jogger-tall/swdura7sfs
+        checked: 2026-11-30
+        sale_ends: null
+        notes: "Tall = 31\" inseam (cuffed jogger). lulu S = 30-31 waist. Not on sale. Classic-Fit Jogger Tall (32\") is $79 but only light grey in S and final sale."
+      - product: TallSlim Everyday Jogger Pant, Small (Black, Charcoal)
+        store: TallSlim (tallslimtees.com)
+        price: 67.50
+        regular_price: 90.00
+        unit: count
+        unit_qty: 1
+        url: https://tallslimtees.com/products/everyday-jogger-pant
+        checked: 2026-11-30
+        sale_ends: null
+        notes: "Small sized for 6'0-6'2\", waist 28-31. Inseam not published. Free shipping only over $150."
+    pick: null
+
+  - id: zip-hoodie-long-sleeve
+    name: Full-zip hoodie, size S with long sleeves
+    qty: 1
+    category: clothing
+    status: researching
+    budget: null
+    must_have:
+      - alpha S chest/fit with longer sleeves
+      - black, grey, or dark blue/green
+    research: research/clothing/sweatpants-zip-hoodies.md
+    options:
+      - product: American Tall Wearever 2.0 French Terry Full-Zip Hoodie, S / Tall (Black, Charcoal Mix, Evening Blue)
+        store: American Tall
+        price: 39.00
+        regular_price: 69.00
+        unit: count
+        unit_qty: 1
+        url: https://americantall.com/products/wearever-french-terry-full-zip-hoodie-2-0-mens-in-black
+        checked: 2026-11-30
+        sale_ends: 2026-11-30
+        notes: "Chart: S Tall = chest 35-37, sleeve 37\" (S Semi Tall = 35\" but sold out in S, all colors). Tall body is cut for 6'3\"+, so torso likely long on 5'10\". Owner reviews (reviews.io, vendor-collected) praise sleeve length; one notes cheap-feeling zipper, thinner fabric."
+      - product: TallSlim Zip Up Hoodie, Small (Black)
+        store: TallSlim (tallslimtees.com)
+        price: 29.50
+        regular_price: 59.00
+        unit: count
+        unit_qty: 1
+        url: https://tallslimtees.com/products/zip-up-hoodie
+        checked: 2026-11-30
+        sale_ends: null
+        notes: "Small sized for 6'0-6'2\", chest 35-37. Only Black (and Red) in stock in S; green/gray/navy sold out. No sleeve measurement published. One review says newer runs fit tighter. Free shipping only over $150."
+      - product: TallSlim Midweight Fleece Full Zip Hoodie, Small (Gray, Light Gray, Denim)
+        store: TallSlim (tallslimtees.com)
+        price: 35.00
+        regular_price: 70.00
+        unit: count
+        unit_qty: 1
+        url: https://tallslimtees.com/products/midweight-fleece-full-zip-hoodie
+        checked: 2026-11-30
+        sale_ends: null
+        notes: "Heavier option. No black/navy/green in S. Same sizing as above."
+    pick: null
