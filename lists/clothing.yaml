@@ -15,6 +15,16 @@ items:
       - black, grey, or dark blue/green
     research: research/clothing/sweatpants-zip-hoodies.md
     options:
+      - product: Nike Sportswear Club Joggers, S Tall (Black, Dark Grey Heather, Fir)
+        store: Nike
+        price: 39.00
+        regular_price: 65.00
+        unit: count
+        unit_qty: 1
+        url: https://www.nike.com/t/sportswear-club-mens-joggers-70PwNzKc/FN3787-010
+        checked: 2026-11-30
+        sale_ends: 2026-11-30
+        notes: "Page shows $65 + 'Extra 40% off ends 11.30' (= ~$39; confirm in bag). Nike S/S Tall waist 29-32. S Tall stock (Nike inventory API): Black HIGH, Dark Grey Heather HIGH, Fir HIGH; Obsidian navy S Tall OOS. Nike does not publish tall inseam. 756 reviews, highly rated."
       - product: American Tall Everyday Fleece Jogger, S / Semi Tall (Black, Charcoal Mix, Grey Mix, Boreal Forest)
         store: American Tall
         price: 48.00
@@ -68,6 +78,16 @@ items:
       - black, grey, or dark blue/green
     research: research/clothing/sweatpants-zip-hoodies.md
     options:
+      - product: Nike Club Full-Zip Fleece Hoodie, S Tall (Black, Obsidian, Dark Grey Heather)
+        store: Nike
+        price: 45.00
+        regular_price: 75.00
+        unit: count
+        unit_qty: 1
+        url: https://www.nike.com/t/club-mens-full-zip-fleece-hoodie-x9RHlVKF/FN3861-010
+        checked: 2026-11-30
+        sale_ends: 2026-11-30
+        notes: "Page shows $75 + 'Extra 40% off ends 11.30' (= ~$45; confirm in bag). Nike S/S Tall chest 35-37.5. S Tall stock: Black HIGH, Obsidian (navy) HIGH, Dark Grey Heather LOW; Fir green S Tall OOS. Nike publishes no tall sleeve/body length. 253 reviews; Nike summary: true to size, a few pilling/lint complaints. Tech Fleece S Tall exists but $120-155, not discounted."
       - product: American Tall Wearever 2.0 French Terry Full-Zip Hoodie, S / Tall (Black, Charcoal Mix, Evening Blue)
         store: American Tall
         price: 39.00

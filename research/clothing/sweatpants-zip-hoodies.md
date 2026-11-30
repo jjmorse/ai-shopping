@@ -10,12 +10,22 @@ Core problem: mainstream "Tall" lines start at M, so a slim waist + long inseam 
 
 ## Options summary
 
+- **Nike** (added after Josh flagged it): S Tall in Club Joggers and Club Full-Zip Hoodie, plus Tech Fleece. Extra 40% off shown on product pages, ends 11/30. Nike publishes no tall inseam/sleeve numbers, so fit length is unverified.
+- **adidas:** has ST sizes, but S Tall is sold out on nearly every pant in its tall section (availability API); only Z.N.E. pant in stock.
+- **Under Armour:** product pages 404'd; not verified.
 - **Dead ends (checked):** Gap VintageSoft joggers/hoodies: Tall sizes exist only M-XXXL (page data has no "S Tall" SKU). J.Crew '83 fleece Tall: M-XXL only. Old Navy "tall sweatpants" page is an SEO page with no men's tall products. American Giant Classic Full Zip S is chest 40-42 (too roomy for a slim S).
 - **American Tall** is the one brand found with an **S in a "Semi Tall" length**: S Semi Tall = waist 29-31, inseam 34-35 (pants) and 35" sleeve (tops). Their "Tall" adds ~2" more. Cyber Monday prices already applied on site (up to 50% off). No extra code found on Slickdeals.
 - **lululemon** sells joggers in *Tall* with letter S (S = 30-31 waist). Tall = 31-32" inseam, but joggers are cuffed so that's normal for a 34" jean inseam. Pricier.
 - **TallSlim (tallslimtees.com)** sizes S for 6'0-6'2" slim builds, 50% off, but limited S colors, no sleeve/inseam specs, $150 free-ship threshold.
 
 ## Recommendation
+
+_Revised 2026-11-30 after adding Nike._
+
+**Hoodie, buy:** Nike Club Full-Zip, S Tall, ~$45 after extra 40% (black or navy). Cheaper than lululemon-tier, a known fit, and Nike's tall is likely less extreme than American Tall's 6'3"+ "Tall" (unverified: Nike publishes no lengths).
+**Pants:** toss-up. American Tall S/Semi Tall ($48) has a published 34-35" inseam; Nike Club Jogger S Tall (~$39) is cheaper but length unpublished.
+
+### Original picks
 
 **Pants, buy:** American Tall Everyday Fleece Jogger, S / Semi Tall, $48. Only option whose chart matches 30x34 exactly; in stock in black, charcoal, grey, and forest green. Want an open hem: same fabric in Straight-Leg (black/navy/charcoal).
 **Runner-up:** lululemon Steady State SuperLoft Jogger Tall, S, $98: known brand, but twice the price and not on sale.
