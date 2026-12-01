@@ -9,7 +9,7 @@ items:
     name: Silk PLA, silver
     qty: null
     category: 3d-printing
-    status: researching
+    status: bought  # Josh ordered filament 2026-11-30; which bundle unconfirmed
     budget: null
     must_have: [1.75 mm, compatible with Bambu X2D]
     research: research/3d-printing/filament.md
@@ -80,7 +80,7 @@ items:
     name: Silk PLA, gold
     qty: null
     category: 3d-printing
-    status: researching
+    status: bought  # Josh ordered filament 2026-11-30; which bundle unconfirmed
     budget: null
     must_have: [1.75 mm, compatible with Bambu X2D]
     research: research/3d-printing/filament.md
@@ -151,7 +151,7 @@ items:
     name: PLA, black
     qty: null
     category: 3d-printing
-    status: researching
+    status: bought  # Josh ordered filament 2026-11-30; which bundle unconfirmed
     budget: null
     must_have: [1.75 mm, compatible with Bambu X2D]
     research: research/3d-printing/filament.md

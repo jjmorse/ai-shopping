@@ -1,7 +1,7 @@
 list: black-friday-2026
 title: Black Friday 2026
 source: https://ourgroceries.com/s/eb8ec6SkBqNyBbDGxL8tjB
-updated: 2026-11-26
+updated: 2026-11-28
 
 # Imported from OurGroceries 2026-11-26. Items already crossed off there
 # (3D Printer, Pull up bar, washer and dryer) are omitted.
@@ -219,36 +219,68 @@ items:
     name: Phone controller
     qty: 1
     category: black-friday
-    status: researching
+    status: bought
     budget: null
-    must_have: [USB-C]
+    must_have: [one controller for OnePlus 15 + ROG Flow Z13 (Linux), analog triggers, back buttons]
     research: research/black-friday/phone-controller.md
     options:
-      - product: Backbone Pro
-        store: Amazon
-        price: 119.99
-        regular_price: 169.99
-        url: https://www.amazon.com/dp/B0DQM23MLZ
-        checked: 2026-11-27
+      - product: GameSir G8+ Bluetooth (black)
+        store: Best Buy
+        price: 63.99
+        regular_price: null
+        url: https://www.bestbuy.com/product/gamesir-g8-plus-bluetooth-mobile-game-controller-nintendo-switch-switch-2-ios-android-tablets-hall-effect-joysticks-triggers-black/J3Q5QYHZ9L/sku/6625298
+        checked: 2026-11-29
         sale_ends: null
-        notes: All-time low; USB-C + Bluetooth; iPhone 15+/Android.
+        notes: "Best price. Free ship next day; pickup I-70 & Tower Rd (2 left 11/29). $79.99 is 'comp. value', not a real was-price."
+      - product: GameSir G8+ Bluetooth (Fortnite Edition blue)
+        store: Amazon
+        price: 71.99
+        regular_price: 89.99
+        url: https://www.amazon.com/dp/B0HKNJZQ46
+        checked: 2026-11-29
+        sale_ends: 2026-11-30
+        notes: "In stock, sold by GameSir Official Store US. Hall sticks/triggers, 2 back buttons, gyro, rumble. BT to phone (110-215 mm). PC via BT or USB-C shows as DS4 (TechRadar). Dongle $24.99 extra (B0HM7CTF6P). 314 g; no phone charging."
       - product: Razer Kishi V3
         store: Amazon
         price: 59.99
         regular_price: 99.99
         url: https://www.amazon.com/dp/B0F233Y5YL
-        checked: 2026-11-27
-        sale_ends: null
-        notes: $1 above all-time low.
-      - product: Backbone One (2nd gen)
+        checked: 2026-11-28
+        sale_ends: 2026-11-30
+        notes: "In stock, sold by Amazon. TMR sticks, Hall triggers, 2 microswitch back buttons, passthrough (slow). Wired only; Z13 via USB-C cable. Linux untested."
+      - product: Razer Kishi V3 Pro
         store: Amazon
-        price: 59.99
+        price: 107.99
+        regular_price: 149.99
+        url: https://www.amazon.com/dp/B0F231T7BG
+        checked: 2026-11-28
+        sale_ends: 2026-11-30
+        notes: "In stock, sold by Amazon. Adds haptics, L4/R4, 8-way D-pad. Wired only."
+      - product: Backbone Pro
+        store: Amazon
+        price: 119.99
+        regular_price: 169.99
+        url: https://www.amazon.com/dp/B0DQM23MLZ
+        checked: 2026-11-28
+        sale_ends: 2026-11-30
+        notes: "In stock, sold by Backbone Labs. ALPS sticks + Hall triggers (Backbone FAQ), drift under 1-yr warranty. BLE to PC/TV; Linux unverified."
+      - product: 8BitDo Ultimate Mobile Gaming Controller
+        store: Amazon
+        price: 49.99
         regular_price: null
-        url: https://link.amazon/B0ekG5Sgi
-        checked: 2026-11-26
+        url: https://www.amazon.com/dp/B0DK36N98Q
+        checked: 2026-11-29
         sale_ends: null
-        notes: "From $60."
-    pick: Backbone Pro
+        notes: "Only 1 left. Bluetooth, Hall sticks/triggers, 2 back paddles, fits 100-170 mm. Listed Android-only; PC use per one owner only."
+      - product: GameSir G8 Galileo (wired)
+        store: Amazon
+        price: 63.99
+        regular_price: 79.99
+        url: https://www.amazon.com/dp/B0CM3C9HRG
+        checked: 2026-11-29
+        sale_ends: null
+        notes: "Wired USB-C mobile-only; not the G8+ Bluetooth. Listed to avoid confusion."
+    pick: GameSir G8+ Bluetooth  # Josh bought 2026-11-29
 
   - id: domain-transfer
     name: Domain transfer
@@ -315,7 +347,7 @@ items:
     name: Socks
     qty: 1
     category: black-friday
-    status: researching
+    status: bought
     budget: null
     must_have: [black, crew, mostly cotton]
     research: null
@@ -350,12 +382,12 @@ items:
         checked: 2026-11-27
         sale_ends: null
         notes: OUT OF STOCK 2026-11-27. $1.67/pair if it returns. Hanes Double Tough dropped (34% cotton).
-    pick: GOLDTOE 656S Black 6-pair
+    pick: GOLDTOE 656S Black 6-pair  # Josh ordered 2026-11-30
   - id: slipper-socks
     name: Slipper socks
     qty: 1
     category: black-friday
-    status: researching
+    status: bought
     budget: null
     must_have: [Acorn brand]
     research: null
@@ -384,12 +416,12 @@ items:
         checked: 2026-11-26
         sale_ends: null
         notes: Lighter fleece version.
-    pick: null
+    pick: null  # Josh ordered 2026-11-30; color/price unconfirmed
   - id: dust-buster
     name: Dust buster
     qty: 1
     category: black-friday
-    status: researching
+    status: bought
     budget: null
     must_have: [cordless]
     research: null
@@ -418,8 +450,7 @@ items:
         checked: 2026-11-27
         sale_ends: null
         notes: In Josh's cart. 4.3 stars / 18.5K. No independent hands-on tests found. No USB-C.
-    pick: null
-
+    pick: null  # Josh ordered 2026-11-30; model unconfirmed (12V in cart vs 16V rec)
   - id: hose
     name: Hose
     qty: 1
@@ -501,7 +532,7 @@ items:
     name: Bath pillow
     qty: 1
     category: black-friday
-    status: researching
+    status: bought
     budget: null
     must_have: [quick-dry mesh, suction cups]
     research: null
@@ -522,4 +553,178 @@ items:
         checked: 2026-11-27
         sale_ends: null
         notes: Bob Vila best overall (2021). In stock, 4.5 stars / 9.2K.
-    pick: Bath Haven 3D mesh
+    pick: Bath Haven 3D mesh  # Josh ordered 2026-11-30; price unconfirmed
+  - id: streaming
+    name: Streaming services (Disney+/Hulu, Netflix, Paramount+)
+    qty: 1
+    category: black-friday
+    status: researching
+    budget: null
+    must_have: [Disney+ and Hulu priority]
+    research: research/black-friday/streaming.md
+    # price = total cost for the promo term; unit_qty = months in that term.
+    # Promos end 11:59 PM PT Nov 30 = 12:59 AM MT Dec 1 (Disney); HBO Max/Paramount+ say "ends 11/30/26".
+    options:
+      - product: Disney+, Hulu Bundle (with ads), Black Friday
+        store: Disney+
+        price: 59.88
+        regular_price: 155.88
+        unit: month
+        unit_qty: 12
+        url: https://www.disneyplus.com/explore/articles/disney-plus-hulu-black-friday-deal
+        checked: 2026-11-27
+        sale_ends: 2026-11-30
+        notes: $4.99/mo x 12, then $12.99/mo. New + eligible returning only; current Disney+/Hulu/ESPN/bundle subs excluded. Not redeemable by gift card. No ESPN.
+      - product: Disney+, Hulu Bundle Premium (no ads), Black Friday
+        store: Disney+
+        price: 179.88
+        regular_price: 263.88
+        unit: month
+        unit_qty: 12
+        url: https://www.disneyplus.com/explore/articles/disney-plus-hulu-black-friday-deal
+        checked: 2026-11-27
+        sale_ends: 2026-11-30
+        notes: $14.99/mo x 12, then $21.99/mo. Same eligibility. Ads still on live/linear content.
+      - product: HBO Max Basic with Ads, Black Friday (stack with Disney+/Hulu deal)
+        store: HBO Max
+        price: 65.88
+        regular_price: 131.88
+        unit: month
+        unit_qty: 12
+        url: https://www.hbomax.com/a/black-friday-2026-terms
+        checked: 2026-11-27
+        sale_ends: 2026-11-30
+        notes: $5.49/mo x 12, then $10.99/mo. New + returning via hbomax.com. With Disney+/Hulu deal = $10.48/mo vs $21.99/mo trio bundle.
+      - product: Disney+, Hulu, HBO Max Bundle (with ads), regular price
+        store: Disney+
+        price: 263.88
+        regular_price: 263.88
+        unit: month
+        unit_qty: 12
+        url: https://www.disneyplus.com/welcome/disney-hulu-hbo-max-bundle
+        checked: 2026-11-27
+        sale_ends: null
+        notes: $21.99/mo; no-ads $34.99/mo. No Black Friday discount. Comparison only.
+      - product: Disney+, Hulu, ESPN Unlimited Bundle (with ads), regular price
+        store: Disney+
+        price: 431.88
+        regular_price: 431.88
+        unit: month
+        unit_qty: 12
+        url: https://www.disneyplus.com/disney-bundle
+        checked: 2026-11-27
+        sale_ends: null
+        notes: $35.99/mo; Premium $44.99/mo. ESPN is NOT in the Black Friday deal (per Disney FAQ). Comparison only.
+      - product: Paramount+ Essential (with ads), Black Friday
+        store: Paramount+
+        price: 5.98
+        regular_price: 17.98
+        unit: month
+        unit_qty: 2
+        url: https://www.paramountplus.com/
+        checked: 2026-11-27
+        sale_ends: 2026-11-30
+        notes: $2.99/mo x 2, then $8.99/mo. New + eligible former subs, monthly plans only.
+      - product: Paramount+ Premium (ad-free), Black Friday
+        store: Paramount+
+        price: 5.98
+        regular_price: 27.98
+        unit: month
+        unit_qty: 2
+        url: https://www.paramountplus.com/
+        checked: 2026-11-27
+        sale_ends: 2026-11-30
+        notes: $2.99/mo x 2, then $13.99/mo. Same price as Essential during promo, so pick Premium. Live TV has ads.
+      - product: Paramount+ Premium (ad-free), annual, promo code 712ZCSHH80Q
+        store: Paramount+
+        price: 69.99
+        regular_price: 139.99
+        unit: month
+        unit_qty: 12
+        url: https://slickdeals.net/f/20398938-paramount-plus-premium-ad-free-for-69-99
+        checked: 2026-11-27
+        sale_ends: null
+        notes: Lead from Slickdeals (posted 2026-11-25), not on Paramount's page. "Select" new/returning accounts; pick Annual tab + Premium, enter code at checkout. Comments mixed (works for some, "invalid" for others). Billed upfront, renews at regular annual price. Beats monthly promo if keeping 12 months.
+      - product: Paramount+ $100 eGift card
+        store: Costco
+        price: 79.99
+        regular_price: 100.00
+        unit: count
+        unit_qty: 1
+        url: https://www.costco.com/p/-/paramount---one-100-egift-card/4201054946
+        checked: 2026-11-27
+        sale_ends: null
+        notes: 20% off Paramount+ at full price. Member-only. Use after the promo ends if keeping it.
+      - product: Netflix $100 eGift card
+        store: Costco
+        price: 89.99
+        regular_price: 100.00
+        unit: count
+        unit_qty: 1
+        url: https://www.costco.com/p/-/netflix---one-100-egift-card/4201067705
+        checked: 2026-11-27
+        sale_ends: null
+        notes: Only Netflix discount found (10%). Netflix has no Black Friday plan deal. Credit applies to existing account.
+    pick: null
+
+  - id: qi-charger-oneplus-15
+    name: Qi wireless charger for OnePlus 15
+    qty: 1
+    category: black-friday
+    status: researching
+    budget: null
+    must_have: [fast wireless on OnePlus 15]
+    research: research/black-friday/oneplus-15-wireless-charger.md
+    options:
+      - product: OnePlus AIRVOOC 50W Magnetic Charger (OAWV08, fan puck)
+        store: Swiftronics USA
+        price: 59.99
+        regular_price: 79.00
+        url: https://swiftronicsinc.com/products/oneplus-airvooc-50w-magnetic-charger
+        checked: 2026-11-28
+        sale_ends: null
+        notes: In stock, ships in 1 business day. Needs magnetic case + 80W+ SUPERVOOC brick (US OnePlus 15 box brick is 80W). Shipping cost not shown until cart.
+      - product: OnePlus 15 Sandstone Magnetic Case (OPC55), official
+        store: Swiftronics USA
+        price: 19.99
+        regular_price: 39.99
+        url: https://swiftronicsinc.com/products/oneplus-15-sandstone-magnetic-case-opc55
+        checked: 2026-11-28
+        sale_ends: null
+        notes: Add-on with charger, same order. Needed only if no magnetic case already.
+      - product: OnePlus 15 Magnetic Case Sandstone/Aramid, official
+        store: Amazon (sold by OP Tech, ships from Amazon)
+        price: 33.99
+        regular_price: 39.99
+        url: https://www.amazon.com/dp/B0FX31XGX4
+        checked: 2026-11-28
+        sale_ends: null
+        notes: Same case, $14 more than Swiftronics but Amazon returns / same-day delivery.
+      - product: OnePlus AIRVOOC 50W Magnetic Charger 2 + Stand (OAWV09, TEC cooling)
+        store: eBay (auskyview, ships from China)
+        price: 89.99
+        regular_price: null
+        url: https://www.ebay.com/itm/358435722520
+        checked: 2026-11-28
+        sale_ends: null
+        notes: Newer model with stand + Peltier cooling. Free shipping, import fees incl., delivery Dec 14-23. Also needs 80W+ SUPERVOOC brick and magnetic case.
+    pick: null
+
+  - id: keychron-q6-pro-michigan
+    name: Keychron Q6 Pro (second, for Michigan)
+    qty: 1
+    category: black-friday
+    status: bought
+    budget: null
+    must_have: [match existing Q6 Pro]
+    research: null
+    options:
+      - product: Keychron Q6 Pro wireless, Carbon Black
+        store: Amazon
+        price: 153.99
+        regular_price: 219.99
+        url: https://www.amazon.com/dp/B0C49L6BBL
+        checked: 2026-11-30
+        sale_ends: 2026-11-30
+        notes: Ties all-time low per camelcamelcamel (avg $198.86). Josh in Michigan ~4 months/yr.
+    pick: Keychron Q6 Pro  # Josh ordered 2026-11-30
